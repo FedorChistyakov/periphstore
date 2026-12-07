@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PeriphStore — периферия</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="logo">⌁ periph<span>store</span></div>
+  <input id="search" placeholder="поиск: клавиатура, logitech…">
+  <div class="hbtns">
+    <button id="ordersBtn" class="ghost">мои заказы</button>
+    <button id="cartBtn">корзина · <b id="cartCount">0</b></button>
+    <button id="authBtn" class="ghost">войти</button>
+  </div>
+</header>
+<nav id="cats"></nav>
+<main id="grid"></main>
+<footer>periphstore · учебный проект: FastAPI + PostgreSQL + Celery + Docker · <a href="/docs">api docs</a></footer>
+
+<dialog id="authDlg">
+  <h3>вход / регистрация</h3>
+  <input id="email" value="demo@mail.ru" placeholder="email">
+  <input id="name" value="демо" placeholder="имя (для регистрации)">
+  <input id="pass" type="password" value="demo1234" placeholder="пароль">
+  <div class="row">
+    <button id="doLogin">войти</button>
+    <button id="doReg" class="ghost">создать аккаунт</button>
+  </div>
+  <p id="authMsg"></p>
+</dialog>
+
+<dialog id="cartDlg">
+  <h3>корзина</h3>
+  <div id="cartList"></div>
+  <div class="row"><b id="cartTotal"></b><button id="doOrder">оформить заказ</button></div>
+  <p id="cartMsg"></p>
+</dialog>
+
+<dialog id="ordersDlg">
+  <h3>мои заказы</h3>
+  <div id="ordersList"></div>
+</dialog>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
